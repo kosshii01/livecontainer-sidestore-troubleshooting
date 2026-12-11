@@ -1,0 +1,54 @@
+SANITIZED EXCERPT — 2026-12-11 JST
+Source: operator-supplied Core Data exception and call stack.
+Removed: memory addresses, object/store UUIDs, account-specific signing suffix,
+bundle fingerprint, persistent object IDs, framework UUIDs and addresses.
+Field names, generic bundle ID, versions, dates and state retained.
+This is an excerpt, not an untouched crash dump.
+
+Illegal attempt to establish a relationship 'releaseTrack' between objects in different contexts
+source: InstalledApp
+    appExtensions = <relationship fault>
+    buildVersion = 0700
+    bundleIdentifier = com.SideStore.SideStore
+    certificateSerialNumber = nil
+    certificateStatusRaw = valid
+    customBundleIdentifier = nil
+    expirationDate = 2026-12-18 07:19:42 +0000
+    hasAlternateIcon = 0
+    hasUpdate = 0
+    installedDate = 2026-06-28 18:14:53 +0000
+    isActive = 1
+    isRefreshing = 0
+    name = SideStore
+    needsResign = 0
+    refreshedDate = 2026-12-11 07:19:42 +0000
+    releaseTrack = nil
+    resignedBundleIdentifier = com.SideStore.SideStore.[REDACTED]
+    storeBuildVersion = nil
+    useMainProfile = 1
+    version = 0.7.0-20260911.328+6032424a
+destination: ReleaseTrack
+    appBundleID = com.SideStore.SideStore
+    installedApp = nil
+    releases = <relationship fault>
+    sourceID = sidestore.io/apps-v2.json
+    track = alpha
+
+Call stack (module and symbol/relative offsets retained):
+0 CoreFoundation + 620780
+1 libobjc.A.dylib objc_exception_throw + 88
+2 CoreData + 190700
+3 CoreData + 188976
+4 SideStore + 2110204
+5 SideStore + 2105960
+6 SideStore + 2120768
+7 CoreData + 1028364
+8 CoreData + 1027960
+9 CoreData + 6968
+10 libdispatch.dylib + 114612
+11 libdispatch.dylib + 43132
+12 libdispatch.dylib + 46192
+13 libdispatch.dylib + 89228
+14 libdispatch.dylib + 87728
+15 libsystem_pthread.dylib _pthread_wqthread + 8
+

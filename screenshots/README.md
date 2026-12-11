@@ -1,0 +1,32 @@
+# Screenshot evidence / 画面証拠索引
+
+The source screenshots were inspected for this report. This index is a textual transcription and not a set of original captures. Identity-bearing images and unrelated home-screen content are excluded. No final success screenshot was provided. See [timeline](../docs/TIMELINE.md) for chronology.
+
+| Evidence | Time JST | Visible content / 画面内容 |
+|---|---|---|
+| S01 | 15:05 | iloader 2.4.3, USB device selected; account signed in |
+| S02 | 15:08 | untrusted developer dialog |
+| S03 | 15:14 | GestaltX connected; supported iOS; CacheExtra 82 |
+| S04 | 15:17 | local document review; J→LL |
+| S05 | 15:28 | ADI -45063 pending session |
+| S06 | 15:32 | verification method prompt |
+| S07 | 15:33 | UDID error |
+| S08 | 15:38 | notification authorization failure |
+| S09 | 15:43 | combined list, VPN failure |
+| S10 | 15:45 | incorrect data format |
+| S11 | 15:47 | older settings layout |
+| S12 | 15:49–50 | Anisette server list, SteX selected |
+| S13 | 15:54 | -1001 timeout |
+| S14 | 15:58 | new setup wizard, build metadata |
+| S15 | 16:01 | ambiguous pairing format |
+| S16 | 16:06 | -45061; signing and registration pending |
+| S17 | 16:13 | bad server response, not signed in |
+| S18 | 16:16/22 | missing signing certificate for SideStore |
+| S19 | 16:25 | original shortcut, both refresh actions and repeated VPN toggles |
+| S20 | 16:33 | missing pairing on purple action |
+| S21 | 16:39 | both records REVOKED |
+| S22 | 16:41 | Resign error history |
+| S23 | 16:41 | LiveContainer 7 DAYS, standalone REVOKED |
+| S24 | 16:43 | standalone long-press menu including Delete App |
+
+Each entry describes observed evidence, not a synthetic screenshot. The complete error wording is in [error catalog](../docs/ERROR_CATALOG.md).

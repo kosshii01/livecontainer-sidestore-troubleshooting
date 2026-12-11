@@ -1,0 +1,23 @@
+# Credential-bearing files; explicit allowlist of reviewed evidence is preferred.
+*.ipa
+*.plist
+*.mobiledevicepairing
+*.sideconf
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+*.mobileprovision
+*.provisionprofile
+*.log
+.env
+.env.*
+private/
+raw/
+backups/
+unredacted/
+.DS_Store
+Thumbs.db
+
