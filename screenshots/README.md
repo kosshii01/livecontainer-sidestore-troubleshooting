@@ -1,6 +1,6 @@
 # Screenshot evidence / 画面証拠索引
 
-The source screenshots were inspected for this report. This index is a textual transcription and not a set of original captures. Identity-bearing images and unrelated home-screen content are excluded. No final success screenshot was provided. See [timeline](../docs/TIMELINE.md) for chronology.
+The source screenshots were inspected for this report. This index is a textual transcription. The two linked PNGs below are cropped, monochrome conversions of actual captures; they are not reconstructed UI. Identity-bearing images and unrelated home-screen content are excluded. No final success screenshot was provided. See [timeline](../docs/TIMELINE.md) for chronology.
 
 | Evidence | Time JST | Visible content / 画面内容 |
 |---|---|---|
@@ -30,3 +30,15 @@ The source screenshots were inspected for this report. This index is a textual t
 | S24 | 16:43 | standalone long-press menu including Delete App |
 
 Each entry describes observed evidence, not a synthetic screenshot. The complete error wording is in [error catalog](../docs/ERROR_CATALOG.md).
+
+## Selected image evidence
+
+**S23 — host restored, obsolete record still revoked:**
+
+![Actual monochrome crop showing SideStore REVOKED and LiveContainer 7 DAYS](host-restored-crop.png)
+
+**S24 — Delete App action on the obsolete SideStore record:**
+
+![Actual monochrome crop of Delete App](delete-obsolete-record-crop.png)
+
+The menu crop is only evidence of the available action, not proof that deletion succeeded. Final success was reported by the operator. Other image evidence is indexed above; original captures are not distributed here.
