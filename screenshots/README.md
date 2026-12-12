@@ -42,3 +42,22 @@ Each entry describes observed evidence, not a synthetic screenshot. The complete
 ![Actual monochrome crop of Delete App](delete-obsolete-record-crop.png)
 
 The menu crop is only evidence of the available action, not proof that deletion succeeded. Final success was reported by the operator. Other image evidence is indexed above; original captures are not distributed here.
+
+## December 12 follow-up (JST)
+
+| Evidence | Time | Screen |
+|---|---|---|
+| S25 | 06:32 | Hosted app invalid code signature |
+| S26 | 06:34–37 | JIT-less test failure and invalid certificate; update time changed, validity unchanged |
+| S27 | 06:41 | Old local certificate active, iloader remote public key only |
+| S28 | 06:42 | Revoke confirmation, not performed as part of successful sequence |
+| S29 | 16:08 | Same state after overwrite |
+| S30 | 16:18–29 | No active local certificate after deactivation, restart and overwrite |
+| S31 | 16:35 | New Certificate type selection |
+| S32 | 16:43 | New SideStore identity with public + private, both remote entries listed |
+| S33 | 16:47 | Activate menu and new active identity |
+| S34 | 16:50 | JIT-less test pass, certificate valid, expiration 2027-12-12 16:33:28 |
+
+![S34 actual diagnostic pass screenshot, cropped and converted to monochrome](jitless-success-2026-12-12.png)
+
+S34 is an actual capture, not a reconstructed screen. Only the diagnostic dialog and status/expiry region are included, without account identifiers. Other new screens are indexed as text, not distributed. The final hosted-app launches are operator-reported rather than captured in this image.

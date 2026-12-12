@@ -2,7 +2,11 @@
 
 [日本語](README.ja.md) | [Recovery guide](docs/RECOVERY_GUIDE.md) | [Error catalog](docs/ERROR_CATALOG.md)
 
-A public, independent case study of recovering LiveContainer + SideStore on an iPhone 15 Pro running iOS 27.2.1, using Windows 11 and iloader 2.4.3. The incident occurred on 2026-12-11 (JST). It began with a GestaltX region-code change and expanded into recovery of expired or unusable sideloaded apps.
+A public, independent case study of recovering LiveContainer + SideStore on an iPhone 15 Pro running iOS 27.2.1, using Windows 11 and iloader 2.4.3. The incident and follow-up occurred on 2026-12-11–12 (JST). It began with a GestaltX region-code change and expanded into recovery of expired or unusable sideloaded apps.
+
+## December 12 follow-up: JIT-less recovery
+
+The host recovered on Dec 11, but hosted apps still failed to launch the next morning. A newly created and activated SideStore development certificate, followed by the recommended resign/import flow, restored JIT-less diagnostics and hosted-app launching. Existing iloader certificate remained registered at the activation stage. See the [follow-up report](reports/jitless-certificate-recovery-2026-12-12.md), [Japanese detailed report](reports/jitless-certificate-recovery-2026-12-12.ja.md), and [JIT-less recovery guide](docs/JITLESS_RECOVERY.md).
 
 ## Outcome
 
@@ -23,6 +27,8 @@ A public, independent case study of recovering LiveContainer + SideStore on an i
 | [Architecture](docs/ARCHITECTURE.md) | Host versus standalone app records |
 | [Automation](docs/AUTOMATION.md) | Shortcuts and validation |
 | [GestaltX](docs/GESTALTX.md) | Initial task and backup caveats |
+| [JIT-less certificate recovery](docs/JITLESS_RECOVERY.md) | Dec 12 recovery procedure |
+| [Follow-up report](reports/jitless-certificate-recovery-2026-12-12.md) | Diagnostic evidence, unsuccessful attempts, successful recovery |
 | [Verification](docs/VERIFICATION.md) | Observed vs unverified results |
 | [References](docs/REFERENCES.md) | Official documentation and relevant reports |
 | [Sanitized log](logs/coredata-release-track.txt) | Core Data exception excerpt |

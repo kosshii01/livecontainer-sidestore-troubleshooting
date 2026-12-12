@@ -24,3 +24,14 @@ E15 does not establish that uninstalling an app revokes a certificate. E13 prove
 E15は削除操作が証明書を失効させた証明ではない。E13はCore Dataの実装上の例外で、データベース全体の破損までは示さない。E12との因果関係も未確定。
 
 See [references](REFERENCES.md) for upstream guidance; labels and outcomes are specific to this case.
+
+## December 12 follow-up / 追加エラー
+
+| ID | Error | Interpretation and observed response |
+|---|---|---|
+| E17 | App signed with latest certificate, but code signature invalid | Hosted app launch failure; check JIT-less diagnostics |
+| E18 | lc.signer.latestCertificateInvalidErr | Diagnostic test library failed; old certificate marked invalid; new SideStore certificate and activation followed by resign/import guidance resolved diagnostic test |
+| E19 | Certificate retrieval failed with saved account (iloader-cert-export) | Generic retrieval failure; iloader itself authenticated successfully; exact internal error unknown |
+| E20 | No active local certificate found / Active signing certificate pending | No usable local identity selected after deactivation; new certificate created and activated |
+
+See [follow-up report](../reports/jitless-certificate-recovery-2026-12-12.md) for evidence and limitations.

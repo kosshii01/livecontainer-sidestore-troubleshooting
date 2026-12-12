@@ -18,3 +18,8 @@ Checked on 2026-12-11. External reports are related cases, not evidence that thi
 - [Original Japanese article by Feni](https://note.com/phoeni/n/n6d65138c93f0): starting point of GestaltX procedure.
 
 日本語：公式マニュアルを優先し、Issueは類似事例として扱う。今回のセッションにおける原因を外部Issueのみで確定しない。
+
+## December 12 follow-up references (checked 2026-12-12)
+- [SideStore #1371](https://github.com/SideStore/SideStore/issues/1371): certificate creation, activation and resign advice; this case preserved the existing remote certificate instead of following the remote removal steps.
+- [iloader #1092](https://github.com/nab138/iloader/issues/1092): similar report of successful signing/installation with missing local private key, not proof of the same internal cause.
+- [iloader-cert-export](https://github.com/Star-Trails/iloader-cert-export): independent Windows export utility attempted unsuccessfully in this case. Do not assume its binary or dependencies have been security audited.

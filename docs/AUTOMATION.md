@@ -31,3 +31,6 @@ In iOS Shortcuts, set a personal time automation to run immediately if supported
 Check the refresh attempt log and host profile expiration before and after a test; compare actual timestamps, not just rounded 7 DAYS. If the old profile expired on 2026-12-18, confirm operation beyond that original expiry. See upstream #1759 for a reported silent failure despite a shortcut appearing to run.
 
 日本語：紫の単体版アクションを削除し、青のLiveContainer用だけにする。VPNは更新完了まで維持。23:55は推奨例で、実際の定時オートメーション設定は未確認。成功表示だけでなく実際の署名期限を検証する。
+
+## December 12 follow-up
+The operator reported completing the post-repair checks, including manual refresh, shortcut and hosted app launch. The JIT-less diagnostic pass is directly observed in a screenshot; the other final checks are operator-reported. The locked scheduled trigger and actual profile expiration advance still need verification. After any future signing repair, test hosted app launch before and after the shortcut as well as the host refresh. See [JIT-less recovery](JITLESS_RECOVERY.md).

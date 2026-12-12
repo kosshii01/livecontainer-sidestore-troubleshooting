@@ -1,0 +1,27 @@
+SANITIZED SELECTED LOG LINES — 2026-12-12 JST
+Source: two operator-provided iloader logs (261 and 490,904 rendered lines).
+Only allowlisted messages are reproduced, with timestamps and module names.
+All other lines omitted; no keys, certificate bytes, account IDs, device IDs or app inventories.
+
+Startup log, original rendered lines 198–261:
+[2026-12-12 15:57:15.818] [Info] <isideload::anisette::remote_v3> Loaded existing anisette state
+[2026-12-12 15:57:16.731] [Debug] <isideload::auth::apple_account> Login step 1 completed
+[2026-12-12 15:57:17.266] [Debug] <isideload::auth::apple_account> Server proof verified
+[2026-12-12 15:57:17.266] [Debug] <isideload::auth::apple_account> Login step 2 completed
+[2026-12-12 15:57:17.266] [Debug] <isideload::auth::apple_account> Initial login successful
+[2026-12-12 15:57:17.266] [Info] <isideload::auth::apple_account> Successfully logged in to Apple ID
+[2026-12-12 15:57:17.709] [Debug] <iloader_lib::account> Created developer session
+[2026-12-12 15:57:17.715] [Debug] <iloader_lib::account> Built sideloader
+
+Installation log, original rendered lines 1793–1825:
+[2026-12-12 15:59:09.190] [Info] <isideload::sideload::cert_identity> Using existing private key from storage
+[2026-12-12 15:59:09.639] [Info] <isideload::sideload::cert_identity> Found matching certificate
+[2026-12-12 15:59:12.488] [Info] <isideload::sideload::application> Injecting certificate for SideStore+LiveContainer
+[2026-12-12 15:59:13.065] [Info] <isideload::sideload::sideloader> Acquired provisioning profile
+[2026-12-12 15:59:13.149] [Info] <isideload::sideload::sideloader> App signed!
+
+Installation log, original rendered lines 3927–3941 (selected status fields):
+Status: "InstallComplete"
+Status: "Complete"
+
+These excerpts were re-read when preparing the follow-up report. The injection message is evidence of a logged operation; it does not establish successful import into SideStore or the exact content of the installed binary.

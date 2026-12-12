@@ -42,3 +42,6 @@ All times are JST, 2026-12-11, approximately as shown in screenshots. O = screen
 - No final screenshot of the success state or independent on-disk profile verification was supplied.
 
 各操作が独立して何を直したかは断定しない。最終状態は利用者報告であり、最終画面や実際のプロファイルの計測結果は未提出。
+
+## 2026-12-12 follow-up / 翌日の追加調査
+The Dec 11 endpoint was only a partial recovery. Hosted app launch failure appeared the next morning. See the [full Dec 12 timeline](../reports/jitless-certificate-recovery-2026-12-12.ja.md#時系列) and [English report](../reports/jitless-certificate-recovery-2026-12-12.md). New SideStore certificate activation was observed at 16:47, diagnostic pass at 16:50, and successful hosted-app launch subsequently reported. The exact intermediate resign/import screens were not captured.
